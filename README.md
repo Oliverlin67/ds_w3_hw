@@ -1,9 +1,15 @@
 # Code Homework 3
 
+## Env Requirments
+- C++ Compiler: MinGW
+- C++ Compiler: Clang++(if you need to compile on macOS)
+- Test input gen: Python 3
+
 ## 檔案說明
 ```bash
 coyu@CoYuMacBook-Pro w3_hw % tree
 .
+├── gen.py             # Python script for generating input1.csv,input2.csv
 ├── input1.csv         # Part 1 input
 ├── input2.csv         # Part 2 input
 ├── output1.csv        # generate after run
@@ -13,7 +19,7 @@ coyu@CoYuMacBook-Pro w3_hw % tree
 ├── w3-win-x86_64.exe  # compiled windows(x86-64) binary file
 └── w3.cpp             # source code
 
-1 directory, 8 files
+1 directory, 9 files
 ```
 
 ## 使用之編譯指令
@@ -30,6 +36,11 @@ x86_64-w64-mingw32-g++ -std=c++20 -O2 -static w3.cpp -o w3-win-x86_64.exe
 ```
 
 ## 執行方式:
+
+- 測試資料產生
+```bash
+python3 ./gen.py
+```
 
 - macOS(arm64)
 ```bash
