@@ -11,12 +11,18 @@ class Account {
 public:
     unsigned int ID;
     char gender;
-    unsigned int phone;
+    unsigned long long phone;
     Account *LChild;
     Account *RChild;
 
     friend std::ostream& operator<<(std::ostream& os, const Account& acc) {
-        return os << "[Node,ID=" << acc.ID << "(gender:" << acc.gender << ", phone:" << acc.phone << ")]";
+        return os << "[Node,ID="
+            << std::setfill('0')
+            << std::setw(6) << acc.ID
+            << "(gender:" << acc.gender
+            << ", phone:"
+            << std::setw(10) << acc.phone
+            << ")]";
     }
 
     friend std::ostream& operator<<(std::ostream& os, const Account *acc) {
@@ -303,7 +309,7 @@ int main() {
     std::cout << "[ID=657535]search result: " << std::endl << acc_bst->search(657535) << std::endl;
     std::cout << "[第2次Insert的ID]search result:" << std::endl << acc_bst->search(acc_bst->insert_history[1]) << std::endl;
     std::cout << "[第9次Insert的ID]search result:" << std::endl << acc_bst->search(acc_bst->insert_history[8]) << std::endl;
-    std::cout << "[ID=031570]search result:" << std::endl << acc_bst->search(031570) << std::endl;
+    std::cout << "[ID=031570]search result:" << std::endl << acc_bst->search(31570) << std::endl;
 
     /* 
     計算目前Tree的高度(深度)，輸出高度的值。
@@ -345,6 +351,14 @@ int main() {
     std::cout << "part 1 depth:" << p1_depth << ", part 2 depth:" << p2_depth << std::endl;
 
     if(!load_data("./input2.csv", *acc_bst)) return 1;
+
+
+    std::cout << "LVR:";
+    acc_bst->inorder(acc_bst->root);
+    std::cout << std::endl << "VLR:";
+    acc_bst->preorder(acc_bst->root);
+    std::cout << std::endl;
+
 
     /*
     再繼續執行以下5次的搜尋與輸出，分別搜尋：第17次(第二輸入檔

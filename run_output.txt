@@ -7,13 +7,13 @@
 LVR:98765 98769 103823 153352 432452 503032 573298 598341 598433 605943 695847 732412 
 VLR:432452 103823 98769 98765 153352 598341 573298 503032 695847 598433 605943 732412 
 [第6次Insert的ID]search result:
-[Node,ID=573298(gender:M, phone:900001005)]
+[Node,ID=573298(gender:M, phone:0900001005)]
 [ID=657535]search result: 
 [Data not found]
 [第2次Insert的ID]search result:
-[Node,ID=598341(gender:M, phone:900001001)]
+[Node,ID=598341(gender:M, phone:0900001001)]
 [第9次Insert的ID]search result:
-[Node,ID=98765(gender:M, phone:900001008)]
+[Node,ID=098765(gender:M, phone:0900001008)]
 [ID=031570]search result:
 [Data not found]
 BST Depth: 5
@@ -33,14 +33,16 @@ part 1 depth:5, part 2 depth:5
 [info]reading rows
 [############]
 [success]data loaded, size:24
+LVR:13432 18769 48765 95837 98765 98769 103823 105943 153352 191141 203823 398433 432452 473298 491452 503032 512011 573298 598341 598433 605943 695847 732412 732422 
+VLR:432452 103823 98769 98765 95837 18769 13432 48765 153352 105943 191141 398433 203823 598341 573298 503032 491452 473298 512011 695847 598433 605943 732412 732422 
 [第17次Insert的ID]search result:
-[Node,ID=105943(gender:M, phone:900002004)]
+[Node,ID=105943(gender:M, phone:0900002004)]
 [ID=649980]search result: 
 [Data not found]
 [第20次Insert的ID]search result:
-[Node,ID=18769(gender:F, phone:900002007)]
+[Node,ID=018769(gender:F, phone:0900002007)]
 [第24次Insert的ID]search result:
-[Node,ID=13432(gender:F, phone:900002011)]
+[Node,ID=013432(gender:F, phone:0900002011)]
 [ID=248966]search result:
 [Data not found]
 BST Depth: 7
